@@ -145,7 +145,7 @@ This password manager is designed for **local system use only**. Please note:
 - There is no cloud synchronization or multi-device support
 - Always ensure you keep your master password secure and never share it with anyone
 - Regular backups of your MySQL database are recommended
-- This application is not intended for enterprise or multi-user environments
+- This application is not intended for enterprise environments
 
 ---
 
